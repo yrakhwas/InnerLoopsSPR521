@@ -70,6 +70,9 @@
 using namespace std;
 
 int main() {
+
+
+    cout << "Hello to you!!!" << endl;
     int n;
     cout << "Введіть розмір фігури: ";
     cin >> n;
